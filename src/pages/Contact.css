@@ -1,0 +1,424 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&display=swap');
+
+.ct-page {
+  --ct-ivory: #fff9f5;
+  --ct-cream: #fffdfb;
+  --ct-blush: #fbe7ee;
+  --ct-espresso: #3b150e;
+  --ct-muted: #6c463b;
+  --ct-rose: #c2186a;
+  --ct-gold: #c9a15a;
+  --ct-gold-soft: rgba(201, 161, 90, 0.36);
+
+  background: var(--ct-ivory);
+  color: var(--ct-espresso);
+  font-family: 'Playfair Display', 'Bodoni Moda', Georgia, serif;
+  overflow-x: clip;
+}
+
+.ct-wrap {
+  position: relative;
+  max-width: 82rem;
+  margin: 0 auto;
+  padding-inline: clamp(1.2rem, 3.5vw, 2.5rem);
+}
+
+.ct-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: Jost, system-ui, sans-serif;
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #9c763d;
+  margin-bottom: 0.85rem;
+}
+
+.ct-eyebrow-line {
+  display: inline-block;
+  width: 2.2rem;
+  height: 1px;
+  background: var(--ct-gold);
+}
+
+/* Hero */
+.ct-hero {
+  position: relative;
+  padding: clamp(3rem, 6vw, 4.75rem) 0 clamp(2rem, 4vw, 2.75rem);
+  overflow: hidden;
+}
+
+.ct-hero-glow {
+  position: absolute;
+  inset: -15% auto auto 0;
+  width: min(44rem, 85vw);
+  height: 26rem;
+  border-radius: 999px;
+  background: radial-gradient(circle, rgba(251, 231, 238, 0.9) 0%, rgba(255, 249, 245, 0) 70%);
+  pointer-events: none;
+}
+
+.ct-head {
+  max-width: 42rem;
+}
+
+.ct-title {
+  margin: 0;
+  font-family: 'Playfair Display', 'Bodoni Moda', Georgia, serif;
+  font-size: clamp(2.6rem, 6vw, 4.6rem);
+  font-weight: 400;
+  line-height: 1.04;
+  letter-spacing: -0.02em;
+}
+
+.ct-title em {
+  color: var(--ct-rose);
+  font-style: italic;
+  font-weight: 500;
+}
+
+.ct-lead {
+  margin: 1rem 0 0;
+  max-width: 36rem;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(1.18rem, 2.2vw, 1.42rem);
+  font-style: italic;
+  line-height: 1.45;
+  color: var(--ct-muted);
+}
+
+/* Main Grid */
+.ct-main {
+  padding-bottom: clamp(3rem, 6vw, 4.5rem);
+}
+
+.ct-grid {
+  display: grid;
+  gap: clamp(2rem, 4vw, 3.25rem);
+  align-items: start;
+}
+
+@media (min-width: 960px) {
+  .ct-grid {
+    grid-template-columns: 0.92fr 1.08fr;
+  }
+}
+
+.ct-concierge {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.ct-info-card {
+  border-radius: 1.75rem;
+  background: var(--ct-cream);
+  border: 1px solid var(--ct-gold-soft);
+  padding: clamp(1.6rem, 3.5vw, 2.4rem);
+  box-shadow: 0 22px 44px -30px rgba(59, 21, 14, 0.3);
+}
+
+.ct-card-eyebrow {
+  display: block;
+  font-family: Jost, system-ui, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #9c763d;
+  margin-bottom: 0.5rem;
+}
+
+.ct-phone {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(1.75rem, 3vw, 2.35rem);
+  color: var(--ct-rose);
+  text-decoration: none;
+  line-height: 1.15;
+}
+
+.ct-phone:hover {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+.ct-info-note {
+  margin: 0.75rem 0 1.35rem;
+  font-family: Jost, system-ui, sans-serif;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--ct-muted);
+}
+
+.ct-details {
+  margin-top: 1.75rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--ct-gold-soft);
+  display: grid;
+  gap: 1.1rem;
+}
+
+.ct-detail-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+}
+
+.ct-detail-row svg {
+  color: var(--ct-gold);
+  margin-top: 0.15rem;
+  flex-shrink: 0;
+}
+
+.ct-detail-row strong {
+  display: block;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: var(--ct-espresso);
+}
+
+.ct-detail-row p {
+  margin: 0.15rem 0 0;
+  font-family: Jost, system-ui, sans-serif;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--ct-muted);
+}
+
+/* Portrait Accent Card */
+.ct-portrait-card {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 1rem 1.25rem;
+  border-radius: 1.5rem;
+  background: linear-gradient(135deg, #fdf0f4, #fff9f5);
+  border: 1px solid var(--ct-gold-soft);
+}
+
+.ct-portrait-frame {
+  width: 5.5rem;
+  height: 6.75rem;
+  border-radius: 999px 999px 0.85rem 0.85rem;
+  overflow: hidden;
+  flex-shrink: 0;
+  border: 1px solid var(--ct-gold);
+}
+
+.ct-portrait-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  display: block;
+}
+
+.ct-portrait-copy p {
+  margin: 0.15rem 0 0;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.18rem;
+  font-style: italic;
+  line-height: 1.35;
+  color: var(--ct-espresso);
+}
+
+/* Form Card */
+.ct-form-card {
+  border-radius: 2rem;
+  background: var(--ct-cream);
+  border: 1px solid var(--ct-gold-soft);
+  padding: clamp(1.75rem, 4vw, 3rem);
+  box-shadow: 0 26px 52px -32px rgba(59, 21, 14, 0.34);
+}
+
+.ct-form-head h2 {
+  margin: 0;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(1.65rem, 3vw, 2.2rem);
+  font-weight: 400;
+  color: var(--ct-espresso);
+}
+
+.ct-form-head p {
+  margin: 0.45rem 0 0;
+  font-family: Jost, system-ui, sans-serif;
+  font-size: 0.94rem;
+  color: var(--ct-muted);
+}
+
+.ct-form-fields {
+  margin-top: 1.75rem;
+  display: grid;
+  gap: 1.35rem;
+}
+
+.ct-two-col {
+  display: grid;
+  gap: 1.35rem;
+}
+
+@media (min-width: 560px) {
+  .ct-two-col {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.ct-field-wrap {
+  display: block;
+}
+
+.ct-field-label {
+  display: block;
+  font-family: Jost, system-ui, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ct-muted);
+  margin-bottom: 0.35rem;
+}
+
+.ct-input {
+  width: 100%;
+  border: 0;
+  border-bottom: 1.5px solid rgba(90, 31, 69, 0.28);
+  background: transparent;
+  padding: 0.65rem 0;
+  font-family: Jost, system-ui, sans-serif;
+  font-size: 1rem;
+  color: var(--ct-espresso);
+  border-radius: 0;
+  transition: border-color 0.2s ease;
+}
+
+.ct-input:focus {
+  outline: none;
+  border-bottom-color: var(--ct-rose);
+}
+
+.ct-textarea {
+  resize: vertical;
+  min-height: 4.5rem;
+}
+
+.ct-error {
+  display: block;
+  margin-top: 0.35rem;
+  font-family: Jost, system-ui, sans-serif;
+  font-size: 0.82rem;
+  color: var(--ct-rose);
+}
+
+/* Buttons */
+.ct-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  border: 0;
+  cursor: pointer;
+  padding: 0.95rem 1.85rem;
+  border-radius: 999px;
+  background: var(--ct-rose);
+  color: #fff;
+  font-family: Jost, system-ui, sans-serif;
+  font-size: 0.92rem;
+  font-weight: 500;
+  text-decoration: none;
+  box-shadow: 0 12px 26px -10px rgba(194, 24, 106, 0.52);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.ct-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 30px -10px rgba(194, 24, 106, 0.65);
+}
+
+.ct-btn-wa {
+  background: var(--ct-espresso);
+  box-shadow: 0 12px 26px -12px rgba(59, 21, 14, 0.45);
+}
+
+.ct-btn-submit {
+  margin-top: 1.75rem;
+  width: 100%;
+}
+
+@media (min-width: 560px) {
+  .ct-btn-submit {
+    width: auto;
+  }
+}
+
+.ct-status {
+  margin: 1rem 0 0;
+  font-family: Jost, system-ui, sans-serif;
+  font-size: 0.92rem;
+  color: var(--ct-espresso);
+}
+
+.ct-status a {
+  color: var(--ct-rose);
+  font-weight: 500;
+  text-decoration: underline;
+}
+
+/* Shortcuts */
+.ct-shortcuts-sec {
+  padding-bottom: clamp(4rem, 7vw, 6rem);
+}
+
+.ct-shortcuts {
+  display: grid;
+  gap: 1rem;
+}
+
+@media (min-width: 720px) {
+  .ct-shortcuts {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.ct-shortcut-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.35rem 1.5rem;
+  border-radius: 1.25rem;
+  background: var(--ct-cream);
+  border: 1px solid var(--ct-gold-soft);
+  text-decoration: none;
+  color: var(--ct-espresso);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.ct-shortcut-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--ct-gold);
+}
+
+.ct-shortcut-card h3 {
+  margin: 0;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+
+.ct-shortcut-card p {
+  margin: 0.2rem 0 0;
+  font-family: Jost, system-ui, sans-serif;
+  font-size: 0.86rem;
+  color: var(--ct-muted);
+}
+
+.ct-shortcut-card svg {
+  color: var(--ct-rose);
+  flex-shrink: 0;
+}
+

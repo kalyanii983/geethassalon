@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@theme { --color-wine:#5a1f45; --color-rose:#c2186a; --color-gold:#f2d9a6; --color-ivory:#fffaf6; --color-blush:#ffe0ea; --color-peach:#ffe9da; --color-lilac:#efe4fb;
+  --font-display:"Bodoni Moda",Georgia,serif; --font-sans:Jost,system-ui,sans-serif; }
+body { background:var(--color-ivory); color:var(--color-wine); font-family:var(--font-sans); overflow-x:hidden }
+h1,h2,h3 { font-family:var(--font-display); line-height:1.02; text-wrap:balance }
+h1 { font-size:clamp(3rem,10vw,9rem) } h2 { font-size:clamp(2.2rem,5vw,4.5rem) } h3 { font-size:1.75rem }
+:focus-visible { outline:3px solid var(--color-gold); outline-offset:3px }
+.wrap { max-width:80rem; margin-inline:auto; padding-inline:1.5rem }
+.arch { border-radius:999px 999px 1rem 1rem; overflow:hidden }
+.blob { border-radius:45% 55% 60% 40%/55% 45% 55% 45%; overflow:hidden }
+.btn { display:inline-flex; gap:.5rem; align-items:center; border-radius:99px; padding:.9rem 1.7rem; background:var(--color-rose); color:#fff; font-weight:500; cursor:pointer }
+.field { display:block; width:100%; border-bottom:2px solid var(--color-wine); background:transparent; padding:.7rem 0 }
+.marquee { display:flex; width:max-content; animation:slide 24s linear infinite }
+.float { animation:float 7s ease-in-out infinite }
+@keyframes slide { to { transform:translateX(-50%) } }
+@keyframes float { 50% { transform:translateY(-18px) rotate(8deg) } }
+@media (prefers-reduced-motion:reduce) { .marquee,.float { animation:none } }
+.btn { box-shadow:0 10px 24px -8px #c2186a80; transition:translate .25s } .btn:hover { translate:0 -3px }
+.btn:disabled { opacity:.45; cursor:not-allowed }

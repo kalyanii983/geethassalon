@@ -1,0 +1,444 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&display=swap');
+
+.gl-page {
+  --gl-ivory: #fff9f5;
+  --gl-cream: #fffdfb;
+  --gl-blush: #fbe7ee;
+  --gl-espresso: #3b150e;
+  --gl-muted: #6c463b;
+  --gl-rose: #c2186a;
+  --gl-gold: #c9a15a;
+  --gl-gold-soft: rgba(201, 161, 90, 0.36);
+
+  background: var(--gl-ivory);
+  color: var(--gl-espresso);
+  font-family: 'Playfair Display', 'Bodoni Moda', Georgia, serif;
+  overflow-x: clip;
+}
+
+.gl-wrap {
+  position: relative;
+  max-width: 82rem;
+  margin: 0 auto;
+  padding-inline: clamp(1.2rem, 3.5vw, 2.5rem);
+}
+
+.gl-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: Jost, system-ui, sans-serif;
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #9c763d;
+  margin-bottom: 0.8rem;
+}
+
+.gl-eyebrow-light {
+  color: #e6c98e;
+}
+
+.gl-eyebrow-line {
+  display: inline-block;
+  width: 2.2rem;
+  height: 1px;
+  background: var(--gl-gold);
+}
+
+/* Hero */
+.gl-hero {
+  position: relative;
+  padding: clamp(3rem, 6vw, 5rem) 0 clamp(2rem, 4vw, 3rem);
+  overflow: hidden;
+}
+
+.gl-hero-glow {
+  position: absolute;
+  inset: -20% auto auto 50%;
+  transform: translateX(-50%);
+  width: min(52rem, 90vw);
+  height: 28rem;
+  border-radius: 999px;
+  background: radial-gradient(circle, rgba(251, 231, 238, 0.9) 0%, rgba(255, 249, 245, 0) 70%);
+  pointer-events: none;
+}
+
+.gl-hero-inner {
+  display: grid;
+  gap: 1.75rem;
+}
+
+.gl-title {
+  margin: 0;
+  font-family: 'Playfair Display', 'Bodoni Moda', Georgia, serif;
+  font-size: clamp(2.6rem, 6vw, 4.75rem);
+  font-weight: 400;
+  line-height: 1.04;
+  letter-spacing: -0.02em;
+}
+
+.gl-title em {
+  color: var(--gl-rose);
+  font-style: italic;
+  font-weight: 500;
+}
+
+.gl-lead {
+  margin: 1rem 0 0;
+  max-width: 36rem;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(1.18rem, 2.2vw, 1.45rem);
+  font-style: italic;
+  line-height: 1.45;
+  color: var(--gl-muted);
+}
+
+.gl-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--gl-gold-soft);
+}
+
+.gl-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.gl-pill {
+  cursor: pointer;
+  border: 1px solid var(--gl-gold-soft);
+  background: var(--gl-cream);
+  color: var(--gl-muted);
+  border-radius: 999px;
+  padding: 0.52rem 1.25rem;
+  font-family: Jost, system-ui, sans-serif;
+  font-size: 0.84rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  transition: all 0.22s ease;
+}
+
+.gl-pill:hover {
+  border-color: var(--gl-gold);
+  color: var(--gl-espresso);
+}
+
+.gl-pill.is-active {
+  background: var(--gl-espresso);
+  border-color: var(--gl-espresso);
+  color: #fff9f5;
+}
+
+.gl-count {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: Jost, system-ui, sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #9c763d;
+}
+
+/* Grid */
+.gl-grid-sec {
+  padding-bottom: clamp(3.5rem, 6vw, 5.5rem);
+}
+
+.gl-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(0.85rem, 2vw, 1.45rem);
+}
+
+@media (min-width: 720px) {
+  .gl-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1080px) {
+  .gl-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.gl-card {
+  position: relative;
+  display: block;
+  padding: 0;
+  border: 1px solid var(--gl-gold-soft);
+  background: var(--gl-blush);
+  overflow: hidden;
+  cursor: zoom-in;
+  text-align: left;
+  aspect-ratio: 3 / 4;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.gl-card.shape-arch {
+  border-radius: 999px 999px 1rem 1rem;
+}
+
+.gl-card.shape-soft {
+  border-radius: 1.4rem;
+}
+
+.gl-card.shape-tall {
+  border-radius: 4.5rem 1rem 4.5rem 1rem;
+}
+
+.gl-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 22px 40px -20px rgba(59, 21, 14, 0.38);
+}
+
+.gl-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  display: block;
+  transition: transform 0.6s ease;
+}
+
+.gl-card:hover img {
+  transform: scale(1.06);
+}
+
+.gl-card-overlay {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 2.5rem 1rem 1rem;
+  background: linear-gradient(180deg, transparent 0%, rgba(36, 12, 8, 0.84) 100%);
+  color: #fffaf6;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.gl-card-cat {
+  font-family: Jost, system-ui, sans-serif;
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #f2d9a6;
+}
+
+.gl-card-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.08rem;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.gl-card-sub {
+  font-family: Jost, system-ui, sans-serif;
+  font-size: 0.76rem;
+  color: rgba(255, 250, 246, 0.78);
+}
+
+/* Closing CTA */
+.gl-cta-sec {
+  padding-bottom: clamp(4rem, 7vw, 6rem);
+}
+
+.gl-cta-card {
+  border-radius: 2rem;
+  background: radial-gradient(circle at top right, #5a1f45 0%, #3b150e 65%);
+  border: 1px solid rgba(201, 161, 90, 0.42);
+  padding: clamp(2rem, 4.5vw, 3.5rem);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  color: #fffaf6;
+}
+
+.gl-cta-title {
+  margin: 0;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(1.9rem, 3.8vw, 2.9rem);
+  font-weight: 400;
+  color: #fffaf6;
+}
+
+.gl-cta-title em {
+  color: #f2d9a6;
+  font-style: italic;
+}
+
+.gl-cta-text {
+  margin: 0.75rem 0 0;
+  max-width: 34rem;
+  font-family: Jost, system-ui, sans-serif;
+  font-size: 0.98rem;
+  line-height: 1.65;
+  color: rgba(255, 250, 246, 0.84);
+}
+
+.gl-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.35rem;
+}
+
+.gl-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.95rem 1.8rem;
+  border-radius: 999px;
+  background: var(--gl-rose);
+  color: #fff;
+  font-family: Jost, system-ui, sans-serif;
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-decoration: none;
+  box-shadow: 0 12px 26px -10px rgba(194, 24, 106, 0.55);
+  transition: transform 0.25s ease;
+}
+
+.gl-btn:hover {
+  transform: translateY(-2px);
+}
+
+.gl-btn-gold {
+  background: linear-gradient(135deg, #d7b26d, #b88e46);
+  color: #240c08;
+  box-shadow: 0 12px 26px -10px rgba(201, 161, 90, 0.5);
+}
+
+.gl-link-light {
+  font-family: Jost, system-ui, sans-serif;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: #fff6ef;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(230, 201, 142, 0.55);
+  padding-bottom: 0.15rem;
+}
+
+/* Lightbox */
+.gl-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background: rgba(24, 9, 14, 0.88);
+  backdrop-filter: blur(8px);
+  display: grid;
+  place-items: center;
+  padding: 1.25rem;
+}
+
+.gl-lb-panel {
+  position: relative;
+  width: min(100%, 54rem);
+  background: var(--gl-cream);
+  border-radius: 1.5rem;
+  overflow: hidden;
+  border: 1px solid var(--gl-gold);
+  display: grid;
+}
+
+@media (min-width: 720px) {
+  .gl-lb-panel {
+    grid-template-columns: 1.1fr 0.9fr;
+  }
+}
+
+.gl-lb-media {
+  position: relative;
+  background: #1d0c12;
+}
+
+.gl-lb-media img {
+  width: 100%;
+  height: 100%;
+  max-height: 74vh;
+  object-fit: cover;
+  object-position: center 20%;
+  display: block;
+}
+
+.gl-lb-close,
+.gl-lb-nav {
+  cursor: pointer;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 999px;
+  border: 1px solid rgba(242, 217, 166, 0.55);
+  background: rgba(36, 12, 8, 0.78);
+  color: #fffaf6;
+  display: grid;
+  place-items: center;
+  transition: background 0.2s ease;
+}
+
+.gl-lb-close {
+  position: absolute;
+  top: 0.85rem;
+  right: 0.85rem;
+  z-index: 2;
+}
+
+.gl-lb-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.gl-lb-prev {
+  left: 0.75rem;
+}
+
+.gl-lb-next {
+  right: 0.75rem;
+}
+
+.gl-lb-close:hover,
+.gl-lb-nav:hover {
+  background: var(--gl-rose);
+}
+
+.gl-lb-info {
+  padding: clamp(1.5rem, 3.5vw, 2.5rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.gl-lb-cat {
+  font-family: Jost, system-ui, sans-serif;
+  font-size: 0.74rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #9c763d;
+}
+
+.gl-lb-title {
+  margin: 0.35rem 0 0;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.85rem;
+  font-weight: 400;
+  color: var(--gl-espresso);
+}
+
+.gl-lb-sub {
+  margin: 0.5rem 0 1.5rem;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.2rem;
+  font-style: italic;
+  color: var(--gl-muted);
+}
+

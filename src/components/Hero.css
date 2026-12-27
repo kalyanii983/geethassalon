@@ -1,0 +1,513 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&display=swap');
+
+.gh-hero {
+    --ivory: #fff6f1;
+    --blush: #fae0d6;
+    --espresso: #3b150e;
+    --espresso-soft: #4e2219;
+    --coral: #dc5f4d;
+    --coral-deep: #be3e34;
+    --gold: #c9a15a;
+    --gold-soft: rgba(201, 161, 90, 0.55);
+
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    color: var(--espresso);
+    background: linear-gradient(115deg, var(--ivory) 25%, var(--blush) 100%);
+    font-family: 'Playfair Display', 'Bodoni Moda', Georgia, serif;
+}
+
+/* Silk Organza Background */
+.gh-bg {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    pointer-events: none;
+}
+
+.gh-bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center bottom;
+    display: block;
+}
+
+.gh-bg-tint {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background: linear-gradient(90deg,
+            rgba(255, 246, 241, 0.55) 0%,
+            rgba(255, 246, 241, 0.18) 46%,
+            rgba(250, 224, 214, 0.08) 100%);
+}
+
+/* Layout Grid — Mobile First */
+.gh-inner {
+    position: relative;
+    max-width: 100%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+        'copy'
+        'stage'
+        'links'
+        'cta';
+    padding: 1.85rem 0 2.75rem;
+    row-gap: 1.15rem;
+}
+
+/* Copy */
+.gh-copy {
+    grid-area: copy;
+    text-align: center;
+    padding-inline: 1.25rem;
+}
+
+.gh-title {
+    margin: 0;
+    font-family: 'Playfair Display', 'Bodoni Moda', Georgia, serif;
+    font-weight: 400;
+    letter-spacing: -0.025em;
+    line-height: 0.9;
+    color: var(--espresso);
+}
+
+.gh-title-top {
+    display: block;
+    font-size: clamp(2.85rem, 13.2vw, 4.4rem);
+    font-weight: 400;
+}
+
+.gh-title-glow {
+    position: relative;
+    display: inline-block;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-style: italic;
+    font-weight: 500;
+    font-size: clamp(3.65rem, 16.5vw, 5.4rem);
+    line-height: 0.86;
+    color: var(--coral);
+    margin-top: 0.02em;
+    padding-bottom: 0.08em;
+}
+
+.gh-swash {
+    display: none;
+}
+
+.gh-sub {
+    margin: 0.7rem auto 0;
+    font-family: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+    font-size: clamp(1.08rem, 4.4vw, 1.4rem);
+    font-weight: 500;
+    font-style: normal;
+    line-height: 1.3;
+    color: var(--espresso);
+    max-width: 22rem;
+}
+
+/* Toggle Stages & Icons */
+.gh-stage-desktop,
+.gh-only-d {
+    display: none;
+}
+
+.gh-stage-mobile {
+    display: block;
+    grid-area: stage;
+    position: relative;
+    width: 100%;
+    max-width: 30rem;
+    margin: 0 auto;
+    aspect-ratio: 410 / 425;
+}
+
+.gh-m-frame {
+    position: absolute;
+    filter: drop-shadow(0 12px 18px rgba(67, 29, 20, 0.16));
+    transition: transform 0.4s ease;
+}
+
+.gh-m-frame.is-active {
+    z-index: 5;
+    transform: scale(1.025);
+}
+
+.gh-m-hair {
+    left: -3%;
+    top: 0%;
+    width: 63%;
+    z-index: 1;
+}
+
+.gh-m-skin {
+    right: -6%;
+    top: 9%;
+    width: 61%;
+    z-index: 2;
+}
+
+.gh-m-makeup {
+    left: 11%;
+    bottom: -1%;
+    width: 78%;
+    z-index: 3;
+}
+
+.gh-frame-svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+}
+
+/* Service Links — Mobile stacked icons with gold dividers */
+.gh-links {
+    grid-area: links;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+    padding-inline: 1rem;
+    margin-top: 0.35rem;
+}
+
+.gh-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.25rem;
+    padding: 0.15rem 0.5rem;
+    text-decoration: none;
+    color: var(--espresso);
+    transition: color 0.25s ease;
+}
+
+.gh-link+.gh-link {
+    border-left: 1px solid var(--gold-soft);
+}
+
+.gh-link:hover,
+.gh-link:focus-visible {
+    color: var(--coral);
+}
+
+.gh-icon-wrap {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.gh-icon {
+    fill: none;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.gh-icon-m {
+    width: 2.75rem;
+    height: 2.75rem;
+    stroke: #9c7942;
+    stroke-width: 1.5;
+}
+
+.gh-link-label {
+    font-family: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+    font-size: clamp(1.18rem, 4.7vw, 1.45rem);
+    font-weight: 500;
+    letter-spacing: 0.01em;
+    line-height: 1;
+}
+
+/* CTA Pill Button — Mobile full centered pill */
+.gh-cta {
+    grid-area: cta;
+    display: flex;
+    justify-content: center;
+    padding-inline: 1.5rem;
+    margin-top: 0.35rem;
+}
+
+.gh-cta-btn {
+    width: 100%;
+    max-width: 22.5rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.85rem;
+    padding: 0.92rem 1.85rem;
+    border-radius: 999px;
+    text-decoration: none;
+    color: #fff;
+    font-family: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(1.08rem, 4.5vw, 1.28rem);
+    font-weight: 400;
+    letter-spacing: 0.01em;
+    background: linear-gradient(90deg, #e16552 0%, #c84b3e 100%);
+    box-shadow:
+        0 12px 24px -10px rgba(190, 62, 52, 0.55),
+        inset 0 1px 0 rgba(255, 255, 255, 0.28);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.gh-cta-btn:hover {
+    transform: translateY(-2px);
+    box-shadow:
+        0 16px 28px -10px rgba(190, 62, 52, 0.65),
+        inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+.gh-arrow {
+    width: 1.55rem;
+    height: 0.95rem;
+    flex-shrink: 0;
+    transition: transform 0.25s ease;
+}
+
+.gh-cta-btn:hover .gh-arrow {
+    transform: translateX(4px);
+}
+
+/* Soft floating animation */
+.gh-float {
+    animation: gh-float 7.5s ease-in-out infinite;
+    transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes gh-float {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+/* ================= DESKTOP (>= 1024px) ================= */
+@media (min-width: 1024px) {
+    .gh-bg img {
+        object-position: right bottom;
+    }
+
+    .gh-bg-tint {
+        background: linear-gradient(90deg,
+                rgba(255, 246, 241, 0.48) 0%,
+                rgba(255, 246, 241, 0.14) 40%,
+                rgba(250, 224, 214, 0) 75%);
+    }
+
+    .gh-inner {
+        max-width: 96rem;
+        min-height: min(calc(100svh - 4.25rem), 49rem);
+        padding: 1.25rem clamp(1.5rem, 3.5vw, 3.5rem) 2.25rem;
+        grid-template-columns: minmax(22rem, 37%) minmax(0, 63%);
+        grid-template-areas:
+            'copy stage'
+            'cta stage'
+            'links stage';
+        grid-template-rows: auto auto auto;
+        align-content: center;
+        column-gap: clamp(0.5rem, 1.5vw, 1.5rem);
+        row-gap: 0;
+    }
+
+    .gh-copy {
+        text-align: left;
+        padding-inline: 0;
+        align-self: end;
+        padding-bottom: 1.65rem;
+        z-index: 4;
+    }
+
+    .gh-title-top {
+        font-size: clamp(3.6rem, 5.8vw, 5.5rem);
+        line-height: 0.94;
+        letter-spacing: -0.02em;
+    }
+
+    .gh-title-glow {
+        font-size: clamp(4.7rem, 7.6vw, 7.25rem);
+        line-height: 0.85;
+        margin-top: -0.04em;
+        margin-left: 0.12em;
+        padding-bottom: 0.18em;
+    }
+
+    .gh-swash {
+        display: block;
+        position: absolute;
+        left: 28%;
+        bottom: -0.02em;
+        width: 96%;
+        height: 0.22em;
+        pointer-events: none;
+    }
+
+    .gh-sub {
+        margin: 0.95rem 0 0;
+        max-width: 28rem;
+        font-family: 'Playfair Display', Georgia, serif;
+        font-style: italic;
+        font-weight: 400;
+        font-size: clamp(1.1rem, 1.55vw, 1.48rem);
+        line-height: 1.35;
+        color: var(--espresso);
+    }
+
+    /* Toggle to Desktop Stage & Icons */
+    .gh-stage-mobile,
+    .gh-only-m {
+        display: none;
+    }
+
+    .gh-only-d {
+        display: inline-flex;
+    }
+
+    .gh-stage-desktop {
+        display: block;
+        grid-area: stage;
+        position: relative;
+        align-self: center;
+        justify-self: stretch;
+        width: 100%;
+        max-width: min(100%, calc((100svh - 6.5rem) * 1.32));
+        margin-inline: auto 0;
+        aspect-ratio: 1000 / 760;
+        z-index: 2;
+    }
+
+    .gh-d-frame {
+        position: absolute;
+        filter: drop-shadow(0 16px 26px rgba(64, 24, 15, 0.18));
+        will-change: transform;
+    }
+
+    .gh-d-frame.is-active {
+        z-index: 6;
+    }
+
+    .gh-d-frame.is-active .gh-float {
+        transform: scale(1.03);
+    }
+
+    .gh-d-hair {
+        left: 0%;
+        top: 1%;
+        width: 52%;
+        z-index: 1;
+    }
+
+    .gh-d-skin {
+        left: 42%;
+        top: 15%;
+        width: 34.5%;
+        z-index: 2;
+    }
+
+    .gh-d-makeup {
+        left: 64.5%;
+        top: 46%;
+        width: 35.5%;
+        z-index: 3;
+    }
+
+    /* CTA Pill Button — Desktop with thin gold border */
+    .gh-cta {
+        justify-content: flex-start;
+        padding-inline: 0;
+        margin-top: 0;
+        z-index: 4;
+    }
+
+    .gh-cta-btn {
+        width: auto;
+        max-width: none;
+        padding: 0.85rem 2.2rem;
+        font-size: clamp(1.05rem, 1.3vw, 1.25rem);
+        background: linear-gradient(90deg, #df624f 0%, #bd3c33 100%);
+        border: 1.5px solid #d4af6a;
+        box-shadow:
+            0 10px 24px -8px rgba(189, 60, 51, 0.55),
+            0 0 0 1px rgba(255, 244, 224, 0.65),
+            inset 0 1px 0 rgba(255, 255, 255, 0.32);
+    }
+
+    /* Desktop horizontal service links with chevron */
+    .gh-links {
+        display: flex;
+        align-items: center;
+        justify-self: start;
+        padding-inline: 0;
+        margin-top: 1.85rem;
+        z-index: 4;
+    }
+
+    .gh-link {
+        flex-direction: row;
+        gap: 0.55rem;
+        padding: 0.3rem 1.2rem;
+        color: var(--espresso);
+    }
+
+    .gh-link:first-child {
+        padding-left: 0;
+    }
+
+    .gh-link+.gh-link {
+        border-left: 1px solid rgba(128, 86, 68, 0.38);
+    }
+
+    .gh-icon-d {
+        width: 2.35rem;
+        height: 2.35rem;
+        stroke: var(--espresso-soft);
+        stroke-width: 1.35;
+    }
+
+    .gh-link:hover .gh-icon-d,
+    .gh-link:focus-visible .gh-icon-d {
+        stroke: var(--coral);
+    }
+
+    .gh-link-label {
+        font-family: 'Playfair Display', Georgia, serif;
+        font-size: clamp(1.02rem, 1.18vw, 1.18rem);
+        font-weight: 400;
+    }
+
+    .gh-chev {
+        width: 0.62rem;
+        height: 0.85rem;
+        opacity: 0.75;
+        margin-left: -0.15rem;
+        transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .gh-link:hover .gh-chev {
+        transform: translateX(3px);
+        opacity: 1;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .gh-float {
+        animation: none !important;
+    }
+
+    .gh-cta-btn,
+    .gh-arrow,
+    .gh-float,
+    .gh-m-frame,
+    .gh-chev {
+        transition: none;
+    }
+}
