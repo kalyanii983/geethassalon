@@ -137,11 +137,23 @@
 }
 
 .gf-brand {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.85rem;
   text-decoration: none;
   font-family: 'Playfair Display', Georgia, serif;
   font-size: 1.75rem;
   color: #fff6f0;
+}
+
+.gf-brand-logo {
+  width: 3.1rem;
+  height: 3.1rem;
+  border-radius: 999px;
+  object-fit: cover;
+  border: 1.5px solid rgba(216, 178, 106, 0.7);
+  background: #fff;
+  flex-shrink: 0;
 }
 
 .gf-brand-line {

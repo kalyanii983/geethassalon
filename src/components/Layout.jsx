@@ -27,7 +27,10 @@ export default function Layout({ children }) {
       <motion.div aria-hidden="true" style={{ scaleX: scrollYProgress }} className="fixed inset-x-0 top-0 z-50 h-1 origin-left bg-rose" />
       <header className="sticky top-0 z-40 bg-ivory/95">
         <div className="wrap flex items-center justify-between py-4">
-          <Link to="/" className="font-display text-2xl">Geethas Salon</Link>
+          <Link to="/" className="flex items-center gap-3 font-display text-2xl">
+            <img src="/images/logo.jpeg" alt="Geethas Salon logo" className="h-11 w-11 rounded-full object-cover ring-1 ring-gold/60 shadow-sm" />
+            <span>Geethas Salon</span>
+          </Link>
           <nav className="hidden gap-7 lg:flex" aria-label="Main">{links('hover:text-rose')}</nav>
           <button className="lg:hidden" onClick={() => setOpen(!open)} aria-expanded={open} aria-label="Menu">{open ? <X /> : <Menu />}</button>
         </div>
@@ -71,8 +74,11 @@ export default function Layout({ children }) {
           <div className="gf-bottom-grid">
             <div>
               <Link to="/" className="gf-brand">
-                Geethas Salon
-                <span className="gf-brand-line" aria-hidden="true" />
+                <img src="/images/logo.jpeg" alt="Geethas Salon logo" className="gf-brand-logo" />
+                <span>
+                  Geethas Salon
+                  <span className="gf-brand-line" aria-hidden="true" />
+                </span>
               </Link>
               <p className="gf-tagline">
                 A place to sit back, say what you have in mind and leave feeling like yourself, only brighter.
