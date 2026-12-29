@@ -34,7 +34,7 @@ export default function Contact() {
     setErrors(err)
     if (Object.keys(err).length) return setLink('')
     const url = wa(
-      `Hello Geethas Salon,\nName: ${d.name.trim()}\nPhone: ${d.phone}\nService: ${d.service}\nPreferred date: ${d.date}\nNotes: ${d.notes || '-'}`
+      `Hello Geethas Salon,\nName: ${d.name.trim()}\nPhone: ${d.phone}\nService: ${d.service}\nPreferred date: ${d.date}\nOffer: Website booking (5% additional discount)\nNotes: ${d.notes || '-'}`
     )
     setLink(url)
     window.open(url, '_blank', 'noopener')
@@ -169,6 +169,10 @@ export default function Contact() {
               className="ct-form-card"
             >
               <div className="ct-form-head">
+                <div className="ct-offer-banner">
+                  <Sparkles size={15} aria-hidden="true" />
+                  <span>Book your appointment here and get additional 5% discount</span>
+                </div>
                 <span className="ct-card-eyebrow">Appointment Enquiry</span>
                 <h2>Request a preferred slot</h2>
                 <p>Your details open directly in WhatsApp — no waiting on hold.</p>

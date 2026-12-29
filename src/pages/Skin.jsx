@@ -30,7 +30,8 @@ const heroStates = [
 ]
 
 const marqueeWords = [
-  'Facials',
+  'Organic Facials',
+  'Hydra with Kansa',
   'Skincare Treatments',
   'Skin Rejuvenation',
   'Threading & Waxing',
@@ -40,29 +41,36 @@ const marqueeWords = [
 
 const rituals = [
   {
-    name: 'Facials',
+    name: 'Organic facials',
     num: '01',
-    tag: 'Signature Calm',
+    tag: 'Botanical & Pure',
     img: IMAGES.n1,
-    flow: ['Gentle cleanse', 'Soft exfoliation', 'Relaxing massage', 'Skin-matched mask'],
+    flow: ['Herbal cleanse', 'Gentle fruit exfoliation', 'Calming facial massage', 'Botanical glow mask'],
+  },
+  {
+    name: 'Hydra facial (Hydra with Kansa)',
+    num: '02',
+    tag: 'Signature Glow',
+    img: IMAGES.n3,
+    flow: ['Deep aqua cleanse', 'Hydra serum infusion', 'Kansa wand massage', 'Cooling radiance lock'],
   },
   {
     name: 'Skincare treatments',
-    num: '02',
+    num: '03',
     tag: 'Focused Care',
     img: IMAGES.n2,
     flow: ['Skin check-in', 'Targeted prep', 'Focused treatment', 'Soothing finish'],
   },
   {
     name: 'Skin rejuvenation',
-    num: '03',
+    num: '04',
     tag: 'Bright & Fresh',
-    img: IMAGES.n3,
+    img: IMAGES.s1,
     flow: ['Refresh cleanse', 'Polishing exfoliation', 'Deep hydration', 'Dewy glow lock'],
   },
   {
     name: 'Beauty care services',
-    num: '04',
+    num: '05',
     tag: 'Everyday Polish',
     img: IMAGES.n4,
     flow: ['Threading', 'Waxing', 'Manicure', 'Pedicure'],
@@ -72,17 +80,17 @@ const rituals = [
 const concerns = [
   {
     key: 'dull',
-    label: 'Dull or tired look',
-    service: 'Skin rejuvenation',
+    label: 'Dull or dehydrated skin',
+    service: 'Hydra facial (Hydra with Kansa)',
     img: IMAGES.n3,
-    note: 'Gentle exfoliating and deeply hydrating care designed to wake up a tired-looking complexion.',
+    note: 'Deep aqua hydration paired with soothing Kansa wand massage to lift, de-puff and restore a fresh, dewy glow.',
   },
   {
     key: 'dry',
-    label: 'Dryness & tightness',
-    service: 'Facials',
+    label: 'Sensitive or dry skin',
+    service: 'Organic facials',
     img: IMAGES.n1,
-    note: 'A calm cleanse, nourishing massage and hydrating mask matched closely to your skin type.',
+    note: 'A pure botanical cleanse, nourishing massage and gentle herbal mask matched closely to delicate skin.',
   },
   {
     key: 'oil',

@@ -1,7 +1,7 @@
-export const PHONE = '+91 93410 12120'
-export const TEL = 'tel:+919341012120'
+export const PHONE = '+91 93806 60616'
+export const TEL = 'tel:+919380660616'
 export const wa = (text = 'Hello Geethas Salon, I would like to book an appointment.') =>
-  `https://wa.me/919341012120?text=${encodeURIComponent(text)}`
+  `https://wa.me/919380660616?text=${encodeURIComponent(text)}`
 export const img = (n) => `/images/${n}.jpg`
 export const nav = [['/', 'Home'], ['/about', 'About'], ['/hair', 'Hair'], ['/skin', 'Skin'], ['/makeup', 'Makeup'], ['/gallery', 'Gallery'], ['/contact', 'Contact']]
 // Sample service content: edit once the client confirms the menu.
@@ -12,7 +12,8 @@ export const services = {
     ['Hair spa', 'Cleanse, massage, mask and steam for hair that feels soft and rested.'],
     ['Hair treatments', 'Care for dryness, frizz or damage, suggested after looking at your hair.']] },
   skin: { title: 'Skin', line: 'Unhurried care for skin that looks fresh and feels comfortable.', items: [
-    ['Facials', 'Cleanse, exfoliate, massage and mask, matched to your skin type.'],
+    ['Organic facials', 'Botanical, chemical-free cleanse, gentle exfoliation, calming massage and herbal mask tailored to your skin.'],
+    ['Hydra facial (Hydra with Kansa)', 'Deep pore cleansing and intense hydration paired with traditional Kansa wand lymphatic massage for a sculpted, radiant glow.'],
     ['Skincare treatments', 'Focused sessions for dullness, dryness or excess oil.'],
     ['Skin rejuvenation', 'Exfoliating and hydrating care to revive a tired complexion.'],
     ['Beauty care services', 'Threading, waxing, manicure and pedicure.']] },

@@ -5,6 +5,7 @@ import Horizontal from '../components/Horizontal'
 import LookBuilder from '../components/LookBuilder'
 import BridalEdit from '../components/BridalEdit'
 import GalleryPreview from '../components/GalleryPreview'
+import ReviewsSection from '../components/ReviewsSection'
 
 export default function Home() {
   return (
@@ -16,6 +17,7 @@ export default function Home() {
       <LookBuilder />
       <BridalEdit />
       <GalleryPreview />
+      <ReviewsSection />
     </>
   )
 }

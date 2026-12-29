@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { motion, useReducedMotion } from 'framer-motion'
 import { services, wa } from '../data/site'
+import ReviewsSection from '../components/ReviewsSection'
 import './About.css'
 
 const philosophy = [
@@ -270,6 +271,8 @@ export default function About() {
           </motion.div>
         </div>
       </section>
+
+      <ReviewsSection />
     </div>
   )
 }

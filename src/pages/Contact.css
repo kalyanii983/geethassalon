@@ -236,6 +236,26 @@
   box-shadow: 0 26px 52px -32px rgba(59, 21, 14, 0.34);
 }
 
+.ct-offer-banner {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #fdf0f4 0%, #f9ebd0 100%);
+  border: 1px solid var(--ct-gold);
+  font-family: Jost, system-ui, sans-serif;
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--ct-espresso);
+}
+
+.ct-offer-banner svg {
+  color: var(--ct-rose);
+  flex-shrink: 0;
+}
+
 .ct-form-head h2 {
   margin: 0;
   font-family: 'Playfair Display', Georgia, serif;

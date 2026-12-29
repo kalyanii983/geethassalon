@@ -251,6 +251,11 @@ export default function Hero() {
           animate="show"
           transition={{ staggerChildren: 0.14 }}
         >
+          <motion.div variants={rise} className="gh-ladies-pill">
+            <span className="gh-ladies-dot" aria-hidden="true">✦</span>
+            <span>Exclusive for Ladies</span>
+            <span className="gh-ladies-dot" aria-hidden="true">✦</span>
+          </motion.div>
           <h1 className="gh-title">
             <motion.span variants={rise} className="gh-title-top">Wear your</motion.span>
             <motion.em variants={rise} className="gh-title-glow">
@@ -313,7 +318,7 @@ export default function Hero() {
           transition={{ duration: 0.75, delay: 0.45, ease: [0.22, 1, 0.36, 1] }}
         >
           <Link to="/contact" className="gh-cta-btn">
-            <span>Book an appointment</span>
+            <span>Book your appointment &amp; get 5% off</span>
             <svg viewBox="0 0 28 16" className="gh-arrow" aria-hidden="true">
               <path d="M1 8h24M19 2l6 6-6 6" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
             </svg>

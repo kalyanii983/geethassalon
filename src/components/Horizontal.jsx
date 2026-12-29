@@ -7,6 +7,8 @@ import { services } from '../data/site'
 const signatureImages = {
   'Haircuts and styling': 'https://i.pinimg.com/736x/11/2a/04/112a04b9b50ad35237acf69676d55d1b.jpg',
   'Hair colouring': 'https://i.pinimg.com/736x/97/68/5a/97685a8ce1bf46c5894c07d73fece35d.jpg',
+  'Organic facials': 'https://i.pinimg.com/736x/40/b5/0a/40b50af5dfe3619073f53ff501ad1390.jpg',
+  'Hydra facial (Hydra with Kansa)': 'https://i.pinimg.com/736x/e4/b1/b6/e4b1b6015f74770a4be9dd2c63793f3d.jpg',
   Facials: 'https://i.pinimg.com/736x/40/b5/0a/40b50af5dfe3619073f53ff501ad1390.jpg',
   'Skincare treatments': 'https://i.pinimg.com/736x/d3/8d/67/d38d6710f6c0b5f98fe006f8ccd5f090.jpg',
   'Bridal makeup': 'https://i.pinimg.com/736x/cc/97/16/cc971684146313efe28c55d64b473f67.jpg',

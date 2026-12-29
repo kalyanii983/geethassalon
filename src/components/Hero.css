@@ -68,6 +68,29 @@
     padding-inline: 1.25rem;
 }
 
+.gh-ladies-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    margin-bottom: 1rem;
+    padding: 0.5rem 1.35rem;
+    border-radius: 999px;
+    background: var(--espresso);
+    border: 1.5px solid var(--gold);
+    color: #f6e6be;
+    font-family: Jost, system-ui, sans-serif;
+    font-size: clamp(0.85rem, 2.6vw, 1.05rem);
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    box-shadow: 0 10px 24px -12px rgba(59, 21, 14, 0.45);
+}
+
+.gh-ladies-dot {
+    color: var(--gold);
+    font-size: 0.85em;
+}
+
 .gh-title {
     margin: 0;
     font-family: 'Playfair Display', 'Bodoni Moda', Georgia, serif;

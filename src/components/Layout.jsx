@@ -29,7 +29,10 @@ export default function Layout({ children }) {
         <div className="wrap flex items-center justify-between py-4">
           <Link to="/" className="flex items-center gap-3 font-display text-2xl">
             <img src="/images/logo.jpeg" alt="Geethas Salon logo" className="h-11 w-11 rounded-full object-cover ring-1 ring-gold/60 shadow-sm" />
-            <span>Geethas Salon</span>
+            <span className="leading-none">
+              <span className="block">Geethas Salon</span>
+              <span className="mt-1 block font-sans text-[11px] font-semibold tracking-[0.22em] text-rose uppercase">Exclusive for Ladies</span>
+            </span>
           </Link>
           <nav className="hidden gap-7 lg:flex" aria-label="Main">{links('hover:text-rose')}</nav>
           <button className="lg:hidden" onClick={() => setOpen(!open)} aria-expanded={open} aria-label="Menu">{open ? <X /> : <Menu />}</button>
@@ -56,7 +59,7 @@ export default function Layout({ children }) {
                 Your chair is <em>waiting.</em>
               </h2>
               <p className="gf-sub">
-                Hair, skin and bridal artistry crafted calmly around you.
+                Hair, skin and bridal artistry crafted calmly around you. Book your appointment here and get an additional 5% discount.
               </p>
             </div>
             <div className="gf-actions">
@@ -105,7 +108,7 @@ export default function Layout({ children }) {
 
           <div className="gf-meta">
             <span>© {new Date().getFullYear()} Geethas Salon. All rights reserved.</span>
-            <span>Hair · Skin · Makeup</span>
+            <span>Exclusive for Ladies · Hair · Skin · Makeup</span>
           </div>
         </div>
       </footer>
